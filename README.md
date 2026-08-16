@@ -23,6 +23,7 @@ This repository focuses on "Agency"—the ability of AI to plan, reason, and exe
 ## Browser & Desktop Automation
 *Tools that allow agents to control software interfaces.*
 
+* [Agent QA](https://github.com/vostride/agent-qa) - Source-available QA agent, CLI, and MCP server that runs natural-language web and mobile tests through configured browser or device providers.
 * [Selenium](https://www.selenium.dev/) - The standard for browser automation, now heavily used by web-browsing agents.
 * [OpenInterpreter](https://github.com/KillianLucas/open-interpreter) - A natural language interface for computers that lets LLMs run code locally.
 
